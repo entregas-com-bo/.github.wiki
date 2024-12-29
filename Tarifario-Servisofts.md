@@ -1,4 +1,3 @@
-# **Tarifario Futurista - Servicios de Servisofts**
 
 Servisofts presenta su oferta de servicios diseñada especialmente para el proyecto **Entregas.com.bo**, proporcionando tecnología de vanguardia y un equipo dedicado al éxito de tu plataforma de gestión y entregas.
 

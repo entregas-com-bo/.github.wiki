@@ -1,8 +1,6 @@
 
 Servisofts presenta su oferta de servicios diseñada exclusivamente para el proyecto **Entregas.com.bo**, ofreciendo tecnología de vanguardia y un equipo multidisciplinario comprometido con el éxito de tu plataforma de gestión y entregas.
 
-![image](https://github.com/user-attachments/assets/9c052b93-cdd7-4838-9e28-88c9e600d7e8)
-
 
 **Los precios están expresados en USDT.**  
 El pago puede realizarse tanto en `USDT` como en su equivalente en dólares estadounidenses (`$us`) o bolivianos (`Bs`).
